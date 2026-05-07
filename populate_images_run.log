@@ -1,0 +1,4 @@
+  File "/home/ubuntu/.openclaw/workspace/populate_images.py", line 34
+    ExtraArgs={'ContentType': 'image/jpeg'}))
+                                            ^
+SyntaxError: unmatched ')'

@@ -1,0 +1,911 @@
+[2026-05-06 22:35:19 +0000] [3934] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:35:19 +0000] [3934] [INFO] Listening at: http://0.0.0.0:5000 (3934)
+[2026-05-06 22:35:19 +0000] [3934] [INFO] Using worker: sync
+[2026-05-06 22:35:19 +0000] [3935] [INFO] Booting worker with pid: 3935
+[2026-05-06 22:35:19 +0000] [3934] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:35:42 +0000] [3934] [INFO] Handling signal: term
+[2026-05-06 22:35:42 +0000] [3935] [INFO] Worker exiting (pid: 3935)
+[2026-05-06 22:35:42 +0000] [3934] [INFO] Worker (pid:3935) was sent SIGTERM!
+[2026-05-06 22:35:42 +0000] [3934] [INFO] Shutting down: Master
+[2026-05-06 22:35:42 +0000] [4008] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:35:42 +0000] [4008] [INFO] Listening at: http://0.0.0.0:5000 (4008)
+[2026-05-06 22:35:42 +0000] [4008] [INFO] Using worker: sync
+[2026-05-06 22:35:42 +0000] [4010] [INFO] Booting worker with pid: 4010
+[2026-05-06 22:35:42 +0000] [4008] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:35:45 +0000] [4010] [WARNING] Invalid request from ip=127.0.0.1: Configuration problem: Request path '/images' does not start with SCRIPT_NAME '/api'
+[2026-05-06 22:35:57 +0000] [4010] [WARNING] Invalid request from ip=127.0.0.1: Configuration problem: Request path '/images' does not start with SCRIPT_NAME '/api'
+[2026-05-06 22:36:12 +0000] [4010] [WARNING] Invalid request from ip=127.0.0.1: Configuration problem: Request path '/images' does not start with SCRIPT_NAME '/api'
+[2026-05-06 22:36:20 +0000] [4008] [INFO] Handling signal: term
+[2026-05-06 22:36:20 +0000] [4010] [INFO] Worker exiting (pid: 4010)
+[2026-05-06 22:36:21 +0000] [4008] [INFO] Worker (pid:4010) was sent SIGTERM!
+[2026-05-06 22:36:21 +0000] [4008] [INFO] Shutting down: Master
+[2026-05-06 22:36:21 +0000] [4097] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:36:21 +0000] [4097] [INFO] Listening at: http://0.0.0.0:5000 (4097)
+[2026-05-06 22:36:21 +0000] [4097] [INFO] Using worker: sync
+[2026-05-06 22:36:21 +0000] [4099] [INFO] Booting worker with pid: 4099
+[2026-05-06 22:36:21 +0000] [4097] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:37:27 +0000] [4097] [INFO] Handling signal: term
+[2026-05-06 22:37:27 +0000] [4099] [INFO] Worker exiting (pid: 4099)
+[2026-05-06 22:37:27 +0000] [4097] [INFO] Worker (pid:4099) was sent SIGTERM!
+[2026-05-06 22:37:27 +0000] [4097] [INFO] Shutting down: Master
+[2026-05-06 22:37:28 +0000] [4155] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:37:28 +0000] [4155] [INFO] Listening at: http://0.0.0.0:5000 (4155)
+[2026-05-06 22:37:28 +0000] [4155] [INFO] Using worker: sync
+[2026-05-06 22:37:28 +0000] [4157] [INFO] Booting worker with pid: 4157
+[2026-05-06 22:37:28 +0000] [4155] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:39:11 +0000] [4157] [INFO] Worker exiting (pid: 4157)
+[2026-05-06 22:39:11 +0000] [4155] [INFO] Handling signal: term
+[2026-05-06 22:39:11 +0000] [4155] [INFO] Worker (pid:4157) was sent SIGTERM!
+[2026-05-06 22:39:11 +0000] [4155] [INFO] Shutting down: Master
+[2026-05-06 22:39:11 +0000] [4216] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:39:11 +0000] [4216] [INFO] Listening at: http://0.0.0.0:5000 (4216)
+[2026-05-06 22:39:11 +0000] [4216] [INFO] Using worker: sync
+[2026-05-06 22:39:11 +0000] [4217] [INFO] Booting worker with pid: 4217
+[2026-05-06 22:39:12 +0000] [4216] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes']
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes']
+[2026-05-06 22:40:19 +0000] [4216] [INFO] Handling signal: term
+[2026-05-06 22:40:19 +0000] [4217] [INFO] Worker exiting (pid: 4217)
+[2026-05-06 22:40:19 +0000] [4216] [INFO] Worker (pid:4217) was sent SIGTERM!
+[2026-05-06 22:40:20 +0000] [4216] [INFO] Shutting down: Master
+[2026-05-06 22:40:29 +0000] [4303] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:40:29 +0000] [4303] [INFO] Listening at: unix:/tmp/gunicorn.sock (4303)
+[2026-05-06 22:40:29 +0000] [4303] [INFO] Using worker: sync
+[2026-05-06 22:40:29 +0000] [4304] [INFO] Booting worker with pid: 4304
+[2026-05-06 22:40:29 +0000] [4303] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:41:06 +0000] [4303] [INFO] Handling signal: term
+[2026-05-06 22:41:06 +0000] [4304] [INFO] Worker exiting (pid: 4304)
+[2026-05-06 22:41:06 +0000] [4303] [INFO] Shutting down: Master
+[2026-05-06 22:41:13 +0000] [4404] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:41:13 +0000] [4404] [INFO] Listening at: unix:/tmp/gunicorn.sock (4404)
+[2026-05-06 22:41:13 +0000] [4404] [INFO] Using worker: sync
+[2026-05-06 22:41:13 +0000] [4405] [INFO] Booting worker with pid: 4405
+[2026-05-06 22:41:13 +0000] [4404] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 22:41:40 +0000] [4404] [INFO] Handling signal: term
+[2026-05-06 22:41:40 +0000] [4405] [INFO] Worker exiting (pid: 4405)
+[2026-05-06 22:41:40 +0000] [4404] [INFO] Shutting down: Master
+[2026-05-06 22:42:10 +0000] [4487] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:42:10 +0000] [4487] [INFO] Listening at: http://0.0.0.0:5000 (4487)
+[2026-05-06 22:42:10 +0000] [4487] [INFO] Using worker: sync
+[2026-05-06 22:42:10 +0000] [4488] [INFO] Booting worker with pid: 4488
+[2026-05-06 22:42:10 +0000] [4487] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes']
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes']
+[2026-05-06 22:42:53 +0000] [4487] [INFO] Handling signal: term
+[2026-05-06 22:42:53 +0000] [4488] [INFO] Worker exiting (pid: 4488)
+[2026-05-06 22:42:54 +0000] [4487] [INFO] Worker (pid:4488) was sent SIGTERM!
+[2026-05-06 22:42:54 +0000] [4487] [INFO] Shutting down: Master
+[2026-05-06 22:42:54 +0000] [4670] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 22:42:54 +0000] [4670] [INFO] Listening at: http://0.0.0.0:5000 (4670)
+[2026-05-06 22:42:54 +0000] [4670] [INFO] Using worker: sync
+[2026-05-06 22:42:54 +0000] [4671] [INFO] Booting worker with pid: 4671
+[2026-05-06 22:42:54 +0000] [4670] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[Flask Debug] Request Path: /
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_index - /
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /style.css
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_style - /style.css
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /script.js
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_script - /script.js
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /favicon.ico
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /upload
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_index - /
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /script.js
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_script - /script.js
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /style.css
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: serve_style - /style.css
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /api/images
+[Flask Debug] Script Root: 
+[Flask Debug] URL Rule: list_images - /api/images
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[Flask Debug] Request Path: /images
+[Flask Debug] Script Root: 
+[Flask Debug] No URL Rule matched.
+[Flask Debug] URL Map Rules: ['/static/<path:filename>', '/api/upload', '/api/images', '/debug-env', '/api/debug-routes', '/', '/style.css', '/script.js']
+[2026-05-06 23:09:35 +0000] [4670] [INFO] Handling signal: term
+[2026-05-06 23:09:35 +0000] [4671] [INFO] Worker exiting (pid: 4671)
+[2026-05-06 23:09:35 +0000] [4670] [INFO] Worker (pid:4671) was sent SIGTERM!
+[2026-05-06 23:09:35 +0000] [4670] [INFO] Shutting down: Master
+[2026-05-06 23:11:28 +0000] [17005] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 23:11:28 +0000] [17005] [INFO] Listening at: http://0.0.0.0:5000 (17005)
+[2026-05-06 23:11:28 +0000] [17005] [INFO] Using worker: sync
+[2026-05-06 23:11:28 +0000] [17006] [INFO] Booting worker with pid: 17006
+[2026-05-06 23:11:28 +0000] [17005] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 23:11:28 +0000] [17006] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-06 23:11:28 +0000] [17006] [INFO] Worker exiting (pid: 17006)
+[2026-05-06 23:11:28 +0000] [17005] [ERROR] Worker (pid:17006) exited with code 3.
+[2026-05-06 23:11:28 +0000] [17005] [ERROR] Shutting down: Master
+[2026-05-06 23:11:28 +0000] [17005] [ERROR] Reason: Worker failed to boot.
+[2026-05-06 23:11:28 +0000] [17008] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 23:11:28 +0000] [17008] [INFO] Listening at: http://0.0.0.0:5000 (17008)
+[2026-05-06 23:11:28 +0000] [17008] [INFO] Using worker: sync
+[2026-05-06 23:11:28 +0000] [17009] [INFO] Booting worker with pid: 17009
+[2026-05-06 23:11:29 +0000] [17008] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 23:11:29 +0000] [17009] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-06 23:11:29 +0000] [17009] [INFO] Worker exiting (pid: 17009)
+[2026-05-06 23:11:29 +0000] [17008] [ERROR] Worker (pid:17009) exited with code 3.
+[2026-05-06 23:11:29 +0000] [17008] [ERROR] Shutting down: Master
+[2026-05-06 23:11:29 +0000] [17008] [ERROR] Reason: Worker failed to boot.
+[2026-05-06 23:11:29 +0000] [17011] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 23:11:29 +0000] [17011] [INFO] Listening at: http://0.0.0.0:5000 (17011)
+[2026-05-06 23:11:29 +0000] [17011] [INFO] Using worker: sync
+[2026-05-06 23:11:29 +0000] [17012] [INFO] Booting worker with pid: 17012
+[2026-05-06 23:11:29 +0000] [17011] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 23:11:30 +0000] [17012] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-06 23:11:30 +0000] [17012] [INFO] Worker exiting (pid: 17012)
+[2026-05-06 23:11:30 +0000] [17011] [ERROR] Worker (pid:17012) exited with code 3.
+[2026-05-06 23:11:30 +0000] [17011] [ERROR] Shutting down: Master
+[2026-05-06 23:11:30 +0000] [17011] [ERROR] Reason: Worker failed to boot.
+[2026-05-06 23:11:30 +0000] [17014] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 23:11:30 +0000] [17014] [INFO] Listening at: http://0.0.0.0:5000 (17014)
+[2026-05-06 23:11:30 +0000] [17014] [INFO] Using worker: sync
+[2026-05-06 23:11:30 +0000] [17015] [INFO] Booting worker with pid: 17015
+[2026-05-06 23:11:30 +0000] [17014] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 23:11:30 +0000] [17015] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-06 23:11:30 +0000] [17015] [INFO] Worker exiting (pid: 17015)
+[2026-05-06 23:11:30 +0000] [17014] [ERROR] Worker (pid:17015) exited with code 3.
+[2026-05-06 23:11:30 +0000] [17014] [ERROR] Shutting down: Master
+[2026-05-06 23:11:30 +0000] [17014] [ERROR] Reason: Worker failed to boot.
+[2026-05-06 23:11:31 +0000] [17019] [INFO] Starting gunicorn 26.0.0
+[2026-05-06 23:11:31 +0000] [17019] [INFO] Listening at: http://0.0.0.0:5000 (17019)
+[2026-05-06 23:11:31 +0000] [17019] [INFO] Using worker: sync
+[2026-05-06 23:11:31 +0000] [17020] [INFO] Booting worker with pid: 17020
+[2026-05-06 23:11:31 +0000] [17019] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-06 23:11:31 +0000] [17020] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-06 23:11:31 +0000] [17020] [INFO] Worker exiting (pid: 17020)
+[2026-05-06 23:11:31 +0000] [17019] [ERROR] Worker (pid:17020) exited with code 3.
+[2026-05-06 23:11:31 +0000] [17019] [ERROR] Shutting down: Master
+[2026-05-06 23:11:31 +0000] [17019] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 02:13:32 +0000] [539] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 02:13:32 +0000] [539] [INFO] Listening at: http://0.0.0.0:5000 (539)
+[2026-05-07 02:13:32 +0000] [539] [INFO] Using worker: sync
+[2026-05-07 02:13:32 +0000] [777] [INFO] Booting worker with pid: 777
+[2026-05-07 02:13:33 +0000] [539] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 02:13:35 +0000] [777] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 02:13:35 +0000] [777] [INFO] Worker exiting (pid: 777)
+[2026-05-07 02:13:35 +0000] [539] [ERROR] Worker (pid:777) exited with code 3.
+[2026-05-07 02:13:35 +0000] [539] [ERROR] Shutting down: Master
+[2026-05-07 02:13:35 +0000] [539] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 02:13:36 +0000] [885] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 02:13:36 +0000] [885] [INFO] Listening at: http://0.0.0.0:5000 (885)
+[2026-05-07 02:13:36 +0000] [885] [INFO] Using worker: sync
+[2026-05-07 02:13:36 +0000] [913] [INFO] Booting worker with pid: 913
+[2026-05-07 02:13:36 +0000] [885] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 02:13:36 +0000] [913] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 02:13:36 +0000] [913] [INFO] Worker exiting (pid: 913)
+[2026-05-07 02:13:36 +0000] [885] [ERROR] Worker (pid:913) exited with code 3.
+[2026-05-07 02:13:36 +0000] [885] [ERROR] Shutting down: Master
+[2026-05-07 02:13:36 +0000] [885] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 02:13:37 +0000] [924] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 02:13:37 +0000] [924] [INFO] Listening at: http://0.0.0.0:5000 (924)
+[2026-05-07 02:13:37 +0000] [924] [INFO] Using worker: sync
+[2026-05-07 02:13:37 +0000] [926] [INFO] Booting worker with pid: 926
+[2026-05-07 02:13:37 +0000] [924] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 02:13:37 +0000] [926] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 02:13:37 +0000] [926] [INFO] Worker exiting (pid: 926)
+[2026-05-07 02:13:37 +0000] [924] [ERROR] Worker (pid:926) exited with code 3.
+[2026-05-07 02:13:37 +0000] [924] [ERROR] Shutting down: Master
+[2026-05-07 02:13:37 +0000] [924] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 02:13:38 +0000] [938] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 02:13:38 +0000] [938] [INFO] Listening at: http://0.0.0.0:5000 (938)
+[2026-05-07 02:13:38 +0000] [938] [INFO] Using worker: sync
+[2026-05-07 02:13:38 +0000] [940] [INFO] Booting worker with pid: 940
+[2026-05-07 02:13:38 +0000] [938] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 02:13:38 +0000] [940] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 02:13:38 +0000] [940] [INFO] Worker exiting (pid: 940)
+[2026-05-07 02:13:38 +0000] [938] [ERROR] Worker (pid:940) exited with code 3.
+[2026-05-07 02:13:38 +0000] [938] [ERROR] Shutting down: Master
+[2026-05-07 02:13:38 +0000] [938] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 02:13:39 +0000] [942] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 02:13:39 +0000] [942] [INFO] Listening at: http://0.0.0.0:5000 (942)
+[2026-05-07 02:13:39 +0000] [942] [INFO] Using worker: sync
+[2026-05-07 02:13:39 +0000] [943] [INFO] Booting worker with pid: 943
+[2026-05-07 02:13:39 +0000] [942] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 02:13:39 +0000] [943] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 02:13:39 +0000] [943] [INFO] Worker exiting (pid: 943)
+[2026-05-07 02:13:39 +0000] [942] [ERROR] Worker (pid:943) exited with code 3.
+[2026-05-07 02:13:39 +0000] [942] [ERROR] Shutting down: Master
+[2026-05-07 02:13:39 +0000] [942] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 19:33:34 +0000] [540] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 19:33:35 +0000] [540] [INFO] Listening at: http://0.0.0.0:5000 (540)
+[2026-05-07 19:33:35 +0000] [540] [INFO] Using worker: sync
+[2026-05-07 19:33:35 +0000] [748] [INFO] Booting worker with pid: 748
+[2026-05-07 19:33:35 +0000] [540] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 19:33:37 +0000] [748] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 19:33:37 +0000] [748] [INFO] Worker exiting (pid: 748)
+[2026-05-07 19:33:37 +0000] [540] [ERROR] Worker (pid:748) exited with code 3.
+[2026-05-07 19:33:37 +0000] [540] [ERROR] Shutting down: Master
+[2026-05-07 19:33:37 +0000] [540] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 19:33:38 +0000] [887] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 19:33:38 +0000] [887] [INFO] Listening at: http://0.0.0.0:5000 (887)
+[2026-05-07 19:33:38 +0000] [887] [INFO] Using worker: sync
+[2026-05-07 19:33:38 +0000] [907] [INFO] Booting worker with pid: 907
+[2026-05-07 19:33:38 +0000] [887] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 19:33:38 +0000] [907] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 19:33:38 +0000] [907] [INFO] Worker exiting (pid: 907)
+[2026-05-07 19:33:38 +0000] [887] [ERROR] Worker (pid:907) exited with code 3.
+[2026-05-07 19:33:38 +0000] [887] [ERROR] Shutting down: Master
+[2026-05-07 19:33:38 +0000] [887] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 19:33:39 +0000] [916] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 19:33:39 +0000] [916] [INFO] Listening at: http://0.0.0.0:5000 (916)
+[2026-05-07 19:33:39 +0000] [916] [INFO] Using worker: sync
+[2026-05-07 19:33:39 +0000] [923] [INFO] Booting worker with pid: 923
+[2026-05-07 19:33:39 +0000] [916] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 19:33:39 +0000] [923] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 19:33:39 +0000] [923] [INFO] Worker exiting (pid: 923)
+[2026-05-07 19:33:40 +0000] [916] [ERROR] Worker (pid:923) exited with code 3.
+[2026-05-07 19:33:40 +0000] [916] [ERROR] Shutting down: Master
+[2026-05-07 19:33:40 +0000] [916] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 19:33:40 +0000] [930] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 19:33:40 +0000] [930] [INFO] Listening at: http://0.0.0.0:5000 (930)
+[2026-05-07 19:33:40 +0000] [930] [INFO] Using worker: sync
+[2026-05-07 19:33:40 +0000] [931] [INFO] Booting worker with pid: 931
+[2026-05-07 19:33:40 +0000] [930] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 19:33:40 +0000] [931] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 19:33:40 +0000] [931] [INFO] Worker exiting (pid: 931)
+[2026-05-07 19:33:40 +0000] [930] [ERROR] Worker (pid:931) exited with code 3.
+[2026-05-07 19:33:40 +0000] [930] [ERROR] Shutting down: Master
+[2026-05-07 19:33:40 +0000] [930] [ERROR] Reason: Worker failed to boot.
+[2026-05-07 19:33:41 +0000] [934] [INFO] Starting gunicorn 26.0.0
+[2026-05-07 19:33:41 +0000] [934] [INFO] Listening at: http://0.0.0.0:5000 (934)
+[2026-05-07 19:33:41 +0000] [934] [INFO] Using worker: sync
+[2026-05-07 19:33:41 +0000] [935] [INFO] Booting worker with pid: 935
+[2026-05-07 19:33:41 +0000] [934] [INFO] Control socket listening at /home/ubuntu/.gunicorn/gunicorn.ctl
+[2026-05-07 19:33:41 +0000] [935] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+                ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+                    ^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/.openclaw/workspace/app.py", line 119, in <module>
+    @app.route('/')
+     ^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 362, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/scaffold.py", line 47, in wrapper_func
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.openclaw/workspace/venv/lib/python3.12/site-packages/flask/sansio/app.py", line 657, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: serve_index
+View function mapping is overwriting an existing endpoint function: serve_index
+[2026-05-07 19:33:41 +0000] [935] [INFO] Worker exiting (pid: 935)
+[2026-05-07 19:33:42 +0000] [934] [ERROR] Worker (pid:935) exited with code 3.
+[2026-05-07 19:33:42 +0000] [934] [ERROR] Shutting down: Master
+[2026-05-07 19:33:42 +0000] [934] [ERROR] Reason: Worker failed to boot.

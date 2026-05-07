@@ -1,0 +1,64 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "ImageFilterJpg",
+      "LambdaFunctionArn": "arn:aws:lambda:us-east-1:007381427961:function:openclaw-image-processor",
+      "Events": ["s3:ObjectCreated:*"],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "suffix",
+              "Value": ".jpg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "ImageFilterJpeg",
+      "LambdaFunctionArn": "arn:aws:lambda:us-east-1:007381427961:function:openclaw-image-processor",
+      "Events": ["s3:ObjectCreated:*"],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "suffix",
+              "Value": ".jpeg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "ImageFilterPng",
+      "LambdaFunctionArn": "arn:aws:lambda:us-east-1:007381427961:function:openclaw-image-processor",
+      "Events": ["s3:ObjectCreated:*"],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "suffix",
+              "Value": ".png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "ImageFilterGif",
+      "LambdaFunctionArn": "arn:aws:lambda:us-east-1:007381427961:function:openclaw-image-processor",
+      "Events": ["s3:ObjectCreated:*"],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "suffix",
+              "Value": ".gif"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

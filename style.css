@@ -1,0 +1,289 @@
+/* CSS Variables for theming */
+:root {
+    --primary-bg: #f4f4f4;
+    --secondary-bg: #fff;
+    --text-color: #333;
+    --heading-color: #007bff;
+    --border-color: #eee;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --button-primary-bg: #007bff;
+    --button-primary-hover: #0056b3;
+    --button-danger-bg: #dc3545;
+    --button-danger-hover: #c82333;
+    --button-success-bg: #28a745;
+    --button-success-hover: #218838;
+}
+
+body.dark-mode {
+    --primary-bg: #1a1a1a;
+    --secondary-bg: #2d2d2d;
+    --text-color: #e0e0e0;
+    --heading-color: #66b3ff;
+    --border-color: #444;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --button-primary-bg: #66b3ff;
+    --button-primary-hover: #4da6ff;
+    --button-danger-bg: #ff6b6b;
+    --button-danger-hover: #ff4747;
+    --button-success-bg: #4caf50;
+    --button-success-hover: #388e3c;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+header {
+    background-color: var(--text-color); /* Use text-color for dark header in light mode, and inverse in dark mode */
+    color: var(--primary-bg); /* Use primary-bg for light text in light mode, and inverse in dark mode */
+    padding: 1em 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header h1 {
+    margin: 0;
+}
+
+#authStatus {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#authStatus button {
+    background-color: var(--button-danger-bg);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+/* Dark Mode Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+    margin-left: 15px; /* Add some space next to the username/logout button */
+}
+
+.switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: var(--secondary-bg);
+    box-shadow: 0 0 10px var(--shadow-color);
+    border-radius: 8px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upload-section, .gallery-section, #authSection {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: var(--heading-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.auth-form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--primary-bg); /* Using primary-bg for forms within secondary-bg main */
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.auth-form h3 {
+    color: var(--heading-color);
+    margin-top: 0;
+    transition: color 0.3s ease;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--secondary-bg); /* Input background color */
+    color: var(--text-color); /* Input text color */
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+
+.auth-form button {
+    background-color: var(--button-primary-bg);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+    background-color: var(--button-primary-hover);
+}
+
+/* Upload Form */
+#uploadForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#imageUpload {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--secondary-bg); /* Input background color */
+    color: var(--text-color); /* Input text color */
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+#uploadForm button {
+    background-color: var(--button-success-bg);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+#uploadForm button:hover {
+    background-color: var(--button-success-hover);
+}
+
+#uploadStatus {
+    font-weight: bold;
+    color: #d8a00a;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    background-color: var(--primary-bg); /* Gallery item card background */
+    box-shadow: 0 2px 5px var(--shadow-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+    /* Fade-in/out styles */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    will-change: opacity, transform;
+}
+
+.gallery-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery-item img {
+    max-width: 100%;
+    height: 150px; /* Fixed height for thumbnails */
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    display: block;
+    margin: 0 auto;
+}
+
+.gallery-item p {
+    padding: 10px;
+    margin: 0;
+    font-size: 0.9em;
+    color: var(--text-color); /* Adjust text color in gallery items */
+    transition: color 0.3s ease;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--text-color); /* Use text-color for dark footer in light mode, and inverse in dark mode */
+    color: var(--primary-bg); /* Use primary-bg for light text in light mode, and inverse in dark mode */
+    margin-top: 40px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
